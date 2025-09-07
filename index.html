@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma R&S - Débora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Olá, candidato 👋</h1>
+    <p>Eu sou a <b>Débora</b> e estarei aqui para te ajudar nessa nova jornada.<br>
+    Essa é uma plataforma exclusivamente minha e você não paga nada para se candidatar nas vagas.</p>
+
+    <div class="login-box">
+      <h2>Login</h2>
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="senha" placeholder="Senha">
+      <button onclick="login()">Entrar</button>
+      <p>Não tem conta? <a href="#" onclick="showCadastro()">Cadastre-se</a></p>
+    </div>
+
+    <div class="cadastro-box" style="display:none;">
+      <h2>Cadastro</h2>
+      <input type="text" id="nome" placeholder="Nome">
+      <input type="email" id="cadastroEmail" placeholder="Email">
+      <input type="password" id="cadastroSenha" placeholder="Senha">
+      <button onclick="cadastrarCandidato()">Cadastrar</button>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
